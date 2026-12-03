@@ -51,6 +51,8 @@
 
 + [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) The most cited deep learning papers.
 
++ [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) A curated index of datasets, simulators, and models for robot perception and action.
+
 + [awesome-nlp](https://github.com/keon/awesome-nlp) A curated list of resources dedicated to Natural Language Processing (NLP).
 
 + [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata) A curated list of awesome big data frameworks, ressources and other awesomeness.
