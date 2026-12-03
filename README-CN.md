@@ -46,6 +46,7 @@
 
 + [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) TensorFlow-专用资源的精选列表
 + [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) 引用最多的深度学习论文
++ [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) 按主题整理机器人感知与行动相关的数据集、仿真环境和模型。
 + [awesome-nlp](https://github.com/keon/awesome-nlp) 精选的自然语言处理（NLP）资源列表
 + [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata) 精选的很棒的大数据框架，资源和其他很棒的清单
 
